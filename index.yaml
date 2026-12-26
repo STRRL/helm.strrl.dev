@@ -9,9 +9,9 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-26T15:25:41.217218-07:00"
+    created: "2026-12-26T23:39:53.643630791Z"
     description: Ingress Controller based on Cloudflare Tunnel
-    digest: 35ee957e528850c0c79686929c1d1b9720e88601dc305539a5cc1987a947b7a4
+    digest: 07283ae60b81f23f08a23bb8be3892ead16c6b0d32e88321936a51700a3db3bc
     home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
     keywords:
     - cloudflare
@@ -616,4 +616,4 @@ entries:
     urls:
     - https://helm.strrl.dev/wonder-mesh-net-2026.119.4.tgz
     version: 2026.119.4
-generated: "2026-12-26T15:25:41.210165-07:00"
+generated: "2026-12-26T23:39:53.642593648Z"
