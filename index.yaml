@@ -2,6 +2,33 @@ apiVersion: v1
 entries:
   cloudflare-tunnel-ingress-controller:
   - annotations:
+      artifacthub.io/containsSecurityUpdates: "true"
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/operator: "true"
+      artifacthub.io/operatorCapabilities: Seamless Upgrades
+      artifacthub.io/prerelease: "true"
+    apiVersion: v2
+    appVersion: 0.1.1
+    created: "2026-12-26T15:25:41.217218-07:00"
+    description: Ingress Controller based on Cloudflare Tunnel
+    digest: 35ee957e528850c0c79686929c1d1b9720e88601dc305539a5cc1987a947b7a4
+    home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
+    keywords:
+    - cloudflare
+    - cloudflare-tunnel
+    - ingress
+    - ingress-controller
+    maintainers:
+    - email: im@strrl.dev
+      name: STRRL
+    name: cloudflare-tunnel-ingress-controller
+    sources:
+    - https://github.com/STRRL/cloudflare-tunnel-ingress-controller
+    type: application
+    urls:
+    - https://helm.strrl.dev/cloudflare-tunnel-ingress-controller-0.1.1.tgz
+    version: 0.1.1
+  - annotations:
       artifacthub.io/containsSecurityUpdates: "false"
       artifacthub.io/license: Apache-2.0
       artifacthub.io/operator: "true"
@@ -9,7 +36,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-08-12T05:36:16.907021095Z"
+    created: "2026-12-26T15:25:41.216343-07:00"
     description: Ingress Controller based on Cloudflare Tunnel
     digest: 04e32d6ab92098cff182fbabbb121154573d4dd05724f051f9fadab4747ceaf9
     home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
@@ -36,7 +63,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.1.0-rc.1
-    created: "2026-08-11T20:37:21.082635039Z"
+    created: "2026-12-26T15:25:41.215479-07:00"
     description: Ingress Controller based on Cloudflare Tunnel
     digest: fe50be69ebd723cd6a29c56297c7d263c57ddfa24b8a0f50d62699b812a2154d
     home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
@@ -63,7 +90,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.1.0-rc.0
-    created: "2026-08-09T21:57:40.260797418Z"
+    created: "2026-12-26T15:25:41.214977-07:00"
     description: Ingress Controller based on Cloudflare Tunnel
     digest: 456e208f9198b426757d7ae0be47164b3f458390aa644eabc1e7c2259792a1df
     home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
@@ -90,7 +117,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.0.24
-    created: "2026-08-09T14:46:56.464985-07:00"
+    created: "2026-12-26T15:25:41.214422-07:00"
     description: Ingress Controller based on Cloudflare Tunnel
     digest: 0f8d4984a06c95d44e552f42b2633a59a94acdc8b8c7b2991a5d518b20c848a7
     home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
@@ -117,7 +144,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.0.23
-    created: "2026-08-09T14:46:56.464662-07:00"
+    created: "2026-12-26T15:25:41.213975-07:00"
     description: Ingress Controller based on Cloudflare Tunnel
     digest: fe2517e03f82d74b1bbac9f6a4deb9c784a4626d545cdf7e2309cd0d8e8084a6
     home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
@@ -144,7 +171,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.0.22
-    created: "2026-08-09T14:46:56.464419-07:00"
+    created: "2026-12-26T15:25:41.213484-07:00"
     description: Ingress Controller based on Cloudflare Tunnel
     digest: 99bf6cab735f2ef83a59d8967c1ff27b05cc341eac3015839b538790e053f09d
     home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
@@ -171,7 +198,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.0.21
-    created: "2026-08-09T14:46:56.464147-07:00"
+    created: "2026-12-26T15:25:41.213055-07:00"
     description: Ingress Controller based on Cloudflare Tunnel
     digest: 8dfafcbc441db9f4d3c530e0d62ed9a9d042593700e2726a99703776000bff8a
     home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
@@ -198,7 +225,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.0.18
-    created: "2026-08-09T14:46:56.463911-07:00"
+    created: "2026-12-26T15:25:41.212625-07:00"
     description: Ingress Controller based on Cloudflare Tunnel
     digest: f276a36b1492871f8076d664df040f9449599a14564b750dedf04bcfed580c85
     home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
@@ -225,7 +252,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.0.16
-    created: "2026-08-09T14:46:56.463698-07:00"
+    created: "2026-12-26T15:25:41.212291-07:00"
     description: Ingress Controller based on Cloudflare Tunnel
     digest: 4cf942b4c8016c93d0f7722dca394c2ad5bbfa75d49a1478165988c1ee8c0099
     home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
@@ -252,7 +279,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.0.15
-    created: "2026-08-09T14:46:56.463475-07:00"
+    created: "2026-12-26T15:25:41.211821-07:00"
     description: Ingress Controller based on Cloudflare Tunnel
     digest: 2d692cb8fc4a2e4e1467680519a5f6954edec0d0b70ee4401f53d5d8f4b0f56a
     home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
@@ -279,7 +306,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.0.14
-    created: "2026-08-09T14:46:56.46325-07:00"
+    created: "2026-12-26T15:25:41.211338-07:00"
     description: Ingress Controller based on Cloudflare Tunnel
     digest: a60b2981a36631c93775351e74c6dfe396bd6fca036d64b1754336371dbba558
     home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
@@ -306,7 +333,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.0.13
-    created: "2026-08-09T14:46:56.463031-07:00"
+    created: "2026-12-26T15:25:41.210913-07:00"
     description: Ingress Controller based on Cloudflare Tunnel
     digest: dd27101dc4bf6fcc126ea1320c6b6f851f6dd89b7d536540dce089babe05f83e
     home: https://github.com/STRRL/cloudflare-tunnel-ingress-controller
@@ -334,7 +361,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 2026.7.25
-    created: "2026-08-09T14:46:56.466819-07:00"
+    created: "2026-12-26T15:25:41.218298-07:00"
     description: Kubernetes operator that provisions Supabase projects and dependencies.
     digest: 3cfe3eb631534937361ba669474ec9ec3acfa9b58016bcdcc467ddf66289c2ce
     home: https://github.com/STRRL/supabase-operator
@@ -360,7 +387,7 @@ entries:
       artifacthub.io/prerelease: "true"
     apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-08-09T14:46:56.466394-07:00"
+    created: "2026-12-26T15:25:41.217789-07:00"
     description: Kubernetes operator that provisions Supabase projects and dependencies.
     digest: 223be404fc58078754aab8f376a9e33ff5864d1c7af63f4539ca38fee691568d
     home: https://github.com/STRRL/supabase-operator
@@ -381,7 +408,7 @@ entries:
   wonder-mesh-net:
   - apiVersion: v2
     appVersion: v2026.629.0
-    created: "2026-08-09T14:46:56.471571-07:00"
+    created: "2026-12-26T15:25:41.228074-07:00"
     description: What a wonder, comrade.
     digest: e74573737299c4948bedc881b088c4f87d69ac19f588a59d206eb6b4bead5ca3
     keywords:
@@ -402,7 +429,7 @@ entries:
     version: 2026.629.0
   - apiVersion: v2
     appVersion: v2026.626.0
-    created: "2026-08-09T14:46:56.471154-07:00"
+    created: "2026-12-26T15:25:41.226856-07:00"
     description: What a wonder, comrade.
     digest: 0da6969a166e7a457bb42f70905fb41a3f5420b0b22d323b14b8441f422b4d1c
     keywords:
@@ -423,7 +450,7 @@ entries:
     version: 2026.626.0
   - apiVersion: v2
     appVersion: v2026.319.1
-    created: "2026-08-09T14:46:56.470726-07:00"
+    created: "2026-12-26T15:25:41.226149-07:00"
     description: What a wonder, comrade.
     digest: 4c81b74b0b57d12bd95e86b5fec27c923b7e45c7b6d472405986274d4cb12256
     keywords:
@@ -444,7 +471,7 @@ entries:
     version: 2026.319.1
   - apiVersion: v2
     appVersion: v2026.319.0
-    created: "2026-08-09T14:46:56.470313-07:00"
+    created: "2026-12-26T15:25:41.22543-07:00"
     description: What a wonder, comrade.
     digest: dac1a09a871137d2164818057b7e53885e4b020e9b93e75480e7c916eefc1e58
     keywords:
@@ -465,7 +492,7 @@ entries:
     version: 2026.319.0
   - apiVersion: v2
     appVersion: v2026.316.0
-    created: "2026-08-09T14:46:56.469864-07:00"
+    created: "2026-12-26T15:25:41.224569-07:00"
     description: What a wonder, comrade.
     digest: e365caf5bfc99fe601cb2e061e894f6ddadf115af38a9e725f3f4d32ff128e47
     keywords:
@@ -486,7 +513,7 @@ entries:
     version: 2026.316.0
   - apiVersion: v2
     appVersion: v2026.211.0
-    created: "2026-08-09T14:46:56.469396-07:00"
+    created: "2026-12-26T15:25:41.222849-07:00"
     description: What a wonder, comrade.
     digest: 2e3fd4d7de4ac60a296dbb0d1ad902ed3053c07e452618d681b8224dc8937e84
     keywords:
@@ -507,7 +534,7 @@ entries:
     version: 2026.211.0
   - apiVersion: v2
     appVersion: v2026.203.0
-    created: "2026-08-09T14:46:56.468646-07:00"
+    created: "2026-12-26T15:25:41.222129-07:00"
     description: What a wonder, comrade.
     digest: 4881c96b54906f89c995d49904b46e60640d574c4971df2fee400e7a89fdfb8c
     keywords:
@@ -528,7 +555,7 @@ entries:
     version: 2026.203.0
   - apiVersion: v2
     appVersion: v2026.126.1
-    created: "2026-08-09T14:46:56.468182-07:00"
+    created: "2026-12-26T15:25:41.221259-07:00"
     description: What a wonder, comrade.
     digest: a2234a39996db8369e6331030e29bb934c468a2b24c6ba013d10dbf2ecbaa048
     keywords:
@@ -549,7 +576,7 @@ entries:
     version: 2026.126.1
   - apiVersion: v2
     appVersion: v2026.126.0
-    created: "2026-08-09T14:46:56.467737-07:00"
+    created: "2026-12-26T15:25:41.219604-07:00"
     description: What a wonder, comrade.
     digest: 1db5df4df9030921373b0b7ca6533507e1d52ca7a04966db76ee9fab818d7c5c
     keywords:
@@ -570,7 +597,7 @@ entries:
     version: 2026.126.0
   - apiVersion: v2
     appVersion: v2026.119.4
-    created: "2026-08-09T14:46:56.467286-07:00"
+    created: "2026-12-26T15:25:41.218954-07:00"
     description: What a wonder, comrade.
     digest: 2c6d9dbe693a92e5b0600e917d74b036feb696df8a737ba690c4d09565b9b104
     keywords:
@@ -589,4 +616,4 @@ entries:
     urls:
     - https://helm.strrl.dev/wonder-mesh-net-2026.119.4.tgz
     version: 2026.119.4
-generated: "2026-08-12T05:36:16.905772278Z"
+generated: "2026-12-26T15:25:41.210165-07:00"
